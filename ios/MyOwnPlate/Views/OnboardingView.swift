@@ -42,6 +42,9 @@ struct OnboardingView: View {
     // Final disclaimer
     @State private var isLoadingModel = false
 
+    // Paywall (shown after the disclaimer, once the model has loaded)
+    @State private var showPaywall = false
+
     private enum Step {
         case name, goal, gender, body, targetWeight, birthday, activity, plan, disclaimer
     }
@@ -141,6 +144,15 @@ struct OnboardingView: View {
     }
 
     var body: some View {
+        if showPaywall {
+            PaywallView(onFinish: finishOnboarding)
+                .transition(.move(edge: .trailing))
+        } else {
+            onboardingSteps
+        }
+    }
+
+    private var onboardingSteps: some View {
         VStack(spacing: 0) {
             // Nav + Progress bar
             HStack(spacing: 12) {
@@ -527,9 +539,13 @@ struct OnboardingView: View {
 
         if viewModel.modelError == nil {
             viewModel.trevoClient.track("onboarding_completed")
-            viewModel.hasCompletedOnboarding = true
-            viewModel.showOnboarding = false
+            withAnimation { showPaywall = true }
         }
+    }
+
+    private func finishOnboarding() {
+        viewModel.hasCompletedOnboarding = true
+        viewModel.showOnboarding = false
     }
 
     // MARK: - Shared components

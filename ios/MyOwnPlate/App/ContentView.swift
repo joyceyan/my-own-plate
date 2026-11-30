@@ -4,9 +4,18 @@ struct ContentView: View {
     @Environment(FoodAnalysisViewModel.self) var viewModel
     @State private var selectedTab = 0
 
+    #if DEBUG
+    private static let debugShowPaywall = UserDefaults.standard.bool(forKey: "showPaywall")
+    #else
+    private static let debugShowPaywall = false
+    #endif
+
     var body: some View {
         Group {
-            if !viewModel.hasCompletedOnboarding {
+            if Self.debugShowPaywall {
+                // DEBUG: launch with `-showPaywall YES`, or `defaults write com.myownplate.app showPaywall -bool YES`
+                PaywallView(onFinish: {})
+            } else if !viewModel.hasCompletedOnboarding {
                 SplashView()
                     .fullScreenCover(isPresented: Binding(
                         get: { viewModel.showOnboarding },

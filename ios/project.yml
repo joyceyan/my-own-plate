@@ -45,3 +45,5 @@ targets:
         SWIFT_VERSION: "6.1"
         TARGETED_DEVICE_FAMILY: "1"
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    scheme:
+      storeKitConfiguration: MyOwnPlate.storekit

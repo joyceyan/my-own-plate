@@ -28,9 +28,11 @@
 		69C49505B8830F325998CAED /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5C189056E2F8F5F0EAE7005 /* ContentView.swift */; };
 		6C9B28D537465C520F89222F /* PhotoPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 146F19E26985EC7AEB90565B /* PhotoPickerView.swift */; };
 		7CBEFFBCAC6D379C693ADEE4 /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8E86E7988BFC5D75B7130FD /* UserProfile.swift */; };
-		83222192AD9A7E92E10F1A89 /* LlamaCppModelService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2EB62F3C24E28912E2BB2A9 /* LlamaCppModelService.swift */; };
+		7CDAE97F46641CDF1E7ADF68 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D022C6EEDAF0579FE292579 /* PaywallView.swift */; };
 		880A43A97348B358759F9EE2 /* RecalculatePlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432A82AE5D0941C93D7F4C17 /* RecalculatePlanView.swift */; };
 		8C5F51324E5BF466681923EF /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49FAF104BEAAE4BEFC4058F4 /* CameraView.swift */; };
+		8E42DEF2351BB8F259606E19 /* LlamaCppModelService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9570014B13E2BCF99BDE083 /* LlamaCppModelService.swift */; };
+		8F7DAFBEFCFABD689435343D /* SubscriptionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6173057E2AB4CB8E791122CA /* SubscriptionService.swift */; };
 		91051C3CABE54568D8E9159E /* ManualEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFC4C35C0B03B13CFCEF8098 /* ManualEntryView.swift */; };
 		98FD66D2818F80541B81AF8B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9055960489E683125EAF4727 /* Assets.xcassets */; };
 		9A770C64B5EC60BE6504C193 /* ModelDownloadService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5023AEFD02E4CBAF336CBC75 /* ModelDownloadService.swift */; };
@@ -49,11 +51,13 @@
 		1E7F592FD50D3AA4145DEF80 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		2332E2CE8FDEA3C8EED682FC /* EditMealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditMealView.swift; sourceTree = "<group>"; };
 		285327B012ED0CFA27C05783 /* ModelLoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelLoadingView.swift; sourceTree = "<group>"; };
+		3D022C6EEDAF0579FE292579 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
 		3FB34BFB4CCAC61E09724CBA /* DailyGoal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyGoal.swift; sourceTree = "<group>"; };
 		432A82AE5D0941C93D7F4C17 /* RecalculatePlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecalculatePlanView.swift; sourceTree = "<group>"; };
 		49FAF104BEAAE4BEFC4058F4 /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraView.swift; sourceTree = "<group>"; };
 		4B05B133F537D1596AEAD126 /* MyOwnPlateApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyOwnPlateApp.swift; sourceTree = "<group>"; };
 		5023AEFD02E4CBAF336CBC75 /* ModelDownloadService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelDownloadService.swift; sourceTree = "<group>"; };
+		6173057E2AB4CB8E791122CA /* SubscriptionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionService.swift; sourceTree = "<group>"; };
 		66AF1431ABF8492B201B0CBA /* MockModelService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockModelService.swift; sourceTree = "<group>"; };
 		6905ABE74F580173BDCDE44F /* ReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewView.swift; sourceTree = "<group>"; };
 		8290B3FA955F8491368BCF20 /* GGUFModels */ = {isa = PBXFileReference; lastKnownFileType = folder; name = GGUFModels; path = MyOwnPlate/Resources/GGUFModels; sourceTree = SOURCE_ROOT; };
@@ -62,6 +66,7 @@
 		9055960489E683125EAF4727 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		9F44733AF6102F8BE1FE70AD /* AnalyzingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyzingView.swift; sourceTree = "<group>"; };
 		A1D115CC9F18445754670BCB /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A9570014B13E2BCF99BDE083 /* LlamaCppModelService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LlamaCppModelService.swift; sourceTree = "<group>"; };
 		AED1BF5A9635E5DF3C10D6F3 /* MealDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealDetailView.swift; sourceTree = "<group>"; };
 		B0381B2547A22A85144AC79D /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		B58BE97EBAA4820B558CB959 /* Meal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Meal.swift; sourceTree = "<group>"; };
@@ -74,7 +79,6 @@
 		E5C189056E2F8F5F0EAE7005 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		EB915DF8B801950C00AA3A33 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
 		F0B584392CF5B63885A20704 /* NutritionResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NutritionResult.swift; sourceTree = "<group>"; };
-		F2EB62F3C24E28912E2BB2A9 /* LlamaCppModelService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LlamaCppModelService.swift; sourceTree = "<group>"; };
 		FDBA24EC58A3BB4768DD5308 /* MealStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealStore.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -161,6 +165,7 @@
 				285327B012ED0CFA27C05783 /* ModelLoadingView.swift */,
 				D02C4378F828BB10DC1BB352 /* NewEntrySheet.swift */,
 				1E7F592FD50D3AA4145DEF80 /* OnboardingView.swift */,
+				3D022C6EEDAF0579FE292579 /* PaywallView.swift */,
 				146F19E26985EC7AEB90565B /* PhotoPickerView.swift */,
 				432A82AE5D0941C93D7F4C17 /* RecalculatePlanView.swift */,
 				6905ABE74F580173BDCDE44F /* ReviewView.swift */,
@@ -186,10 +191,11 @@
 		FEDD3AEC47DB151656A161FA /* Services */ = {
 			isa = PBXGroup;
 			children = (
+				A9570014B13E2BCF99BDE083 /* LlamaCppModelService.swift */,
 				66AF1431ABF8492B201B0CBA /* MockModelService.swift */,
 				5023AEFD02E4CBAF336CBC75 /* ModelDownloadService.swift */,
 				0323B436489E8DD5069C13E1 /* ModelService.swift */,
-				F2EB62F3C24E28912E2BB2A9 /* LlamaCppModelService.swift */,
+				6173057E2AB4CB8E791122CA /* SubscriptionService.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -280,6 +286,7 @@
 				ADDF312A071C2C8BF184CAAC /* EditMealView.swift in Sources */,
 				593C68F45D764FD2E92FC2AB /* FoodAnalysisViewModel.swift in Sources */,
 				0E6420E988ADAA1876A8D7BC /* HistoryView.swift in Sources */,
+				8E42DEF2351BB8F259606E19 /* LlamaCppModelService.swift in Sources */,
 				91051C3CABE54568D8E9159E /* ManualEntryView.swift in Sources */,
 				C61275BE63413B532D2181FC /* Meal.swift in Sources */,
 				B4F59C0206ACFB061871AE38 /* MealDetailView.swift in Sources */,
@@ -292,12 +299,13 @@
 				E94526CAEBEF00BF7F673754 /* NewEntrySheet.swift in Sources */,
 				AB097C0FCD09443869CCA704 /* NutritionResult.swift in Sources */,
 				4F7C456A149334B179B586F8 /* OnboardingView.swift in Sources */,
+				7CDAE97F46641CDF1E7ADF68 /* PaywallView.swift in Sources */,
 				6C9B28D537465C520F89222F /* PhotoPickerView.swift in Sources */,
 				880A43A97348B358759F9EE2 /* RecalculatePlanView.swift in Sources */,
 				1B98C85C9130DECB6C3AE1CB /* ReviewView.swift in Sources */,
-				83222192AD9A7E92E10F1A89 /* LlamaCppModelService.swift in Sources */,
 				09616FAFE244181EB745A457 /* SettingsView.swift in Sources */,
 				363E42F206A578A4AD83781F /* SplashView.swift in Sources */,
+				8F7DAFBEFCFABD689435343D /* SubscriptionService.swift in Sources */,
 				463E51023DF2A8621338A4C8 /* Theme.swift in Sources */,
 				482FF1CCD9A7768DC3780A2F /* TodayView.swift in Sources */,
 				7CBEFFBCAC6D379C693ADEE4 /* UserProfile.swift in Sources */,
