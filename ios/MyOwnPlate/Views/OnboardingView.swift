@@ -526,6 +526,7 @@ struct OnboardingView: View {
         isLoadingModel = false
 
         if viewModel.modelError == nil {
+            viewModel.trevoClient.track("onboarding_completed")
             viewModel.hasCompletedOnboarding = true
             viewModel.showOnboarding = false
         }

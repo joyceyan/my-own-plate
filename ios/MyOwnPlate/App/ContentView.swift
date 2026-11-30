@@ -23,6 +23,9 @@ struct ContentView: View {
             }
         }
         .preferredColorScheme(.dark)
+        .onAppear {
+            viewModel.trevoClient.track("page_view", properties: ["path": "ContentView"])
+        }
     }
 
     private var mainView: some View {

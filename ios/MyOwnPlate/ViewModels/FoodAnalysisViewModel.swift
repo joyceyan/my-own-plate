@@ -1,4 +1,5 @@
 import SwiftUI
+import TrevoSDK
 
 enum AnalysisPhase {
     case photoPicker
@@ -14,6 +15,7 @@ final class FoodAnalysisViewModel {
     let modelService: any ModelService
     let modelDownloadService = ModelDownloadService()
     let mealStore = MealStore()
+    let trevoClient = TrevoClient(options: TrevoOptions(apiKey: "tsk_live_fcb798917707da03b5d30b756856339f"))
     var userProfile: UserProfile = UserProfile.load() {
         didSet { userProfile.save() }
     }

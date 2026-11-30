@@ -1,7 +1,12 @@
+import Combine
 import SwiftUI
 
 struct SplashView: View {
     @Environment(FoodAnalysisViewModel.self) var viewModel
+    @State private var variant: String?
+    @State private var variantSubscription: AnyCancellable?
+
+    private var isVariant: Bool { variant == "variant" }
 
     var body: some View {
         VStack(spacing: 0) {
@@ -15,7 +20,9 @@ struct SplashView: View {
 
             // Phone illustration
             phoneIllustration
-                .padding(.bottom, 32)
+                .scaleEffect(isVariant ? 0.85 : 1.0)
+                .frame(width: isVariant ? 136 : 160, height: isVariant ? 221 : 260)
+                .padding(.bottom, isVariant ? 20 : 32)
 
             // Subtitle
             Text("Easy, private calorie tracking")
@@ -24,10 +31,17 @@ struct SplashView: View {
                 .multilineTextAlignment(.center)
                 .padding(.horizontal, 40)
 
+            if isVariant {
+                howItWorksList
+                    .padding(.top, 24)
+                    .padding(.horizontal, 40)
+            }
+
             Spacer()
 
             // Let's Go button
             Button {
+                viewModel.trevoClient.track("onboarding_started")
                 viewModel.showOnboarding = true
             } label: {
                 Text("Let's Go")
@@ -42,6 +56,39 @@ struct SplashView: View {
             .padding(.bottom, 32)
         }
         .background(Theme.background)
+        .task {
+            let client = viewModel.trevoClient
+            await client.ready()
+            variant = client.getVariant("say-what-the-app-does-and-what-private")
+            variantSubscription = client.onChange {
+                variant = client.getVariant("say-what-the-app-does-and-what-private")
+            }
+        }
+        .onDisappear {
+            variantSubscription?.cancel()
+        }
+    }
+
+    // MARK: - How it works
+
+    private var howItWorksList: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            howItWorksRow(icon: "camera.fill", text: "Snap a photo, get calories and macros")
+            howItWorksRow(icon: "lock.fill", text: "The AI runs on your phone. Nothing is uploaded.")
+            howItWorksRow(icon: "pencil", text: "Or log any meal by hand")
+        }
+    }
+
+    private func howItWorksRow(icon: String, text: String) -> some View {
+        HStack(spacing: 12) {
+            Image(systemName: icon)
+                .font(.subheadline)
+                .foregroundStyle(Theme.textSecondary)
+                .frame(width: 20)
+            Text(text)
+                .font(.subheadline)
+                .foregroundStyle(Theme.textSecondary)
+        }
     }
 
     // MARK: - Phone illustration

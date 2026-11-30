@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		39B434927E3D34EF4E1100E3 /* TrevoSDK in Frameworks */ = {isa = PBXBuildFile; productRef = BFA0B7594AB5D8CDCCAAC81A /* TrevoSDK */; };
 		070887D901C9EC5D0D33A465 /* ModelService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0323B436489E8DD5069C13E1 /* ModelService.swift */; };
 		07738ABD8E0ACF09D30EFF4D /* LlamaSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 397E4D8EA9E864FE1570D9B5 /* LlamaSwift */; };
 		09616FAFE244181EB745A457 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1D115CC9F18445754670BCB /* SettingsView.swift */; };
@@ -82,6 +83,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				39B434927E3D34EF4E1100E3 /* TrevoSDK in Frameworks */,
 				07738ABD8E0ACF09D30EFF4D /* LlamaSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -209,6 +211,7 @@
 			);
 			name = MyOwnPlate;
 			packageProductDependencies = (
+				BFA0B7594AB5D8CDCCAAC81A /* TrevoSDK */,
 				397E4D8EA9E864FE1570D9B5 /* LlamaSwift */,
 			);
 			productName = MyOwnPlate;
@@ -239,6 +242,7 @@
 			mainGroup = 84038DEA6766DDDCEBDCDD8B;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
+				F70F972B9BE5F07D3579BB39 /* XCRemoteSwiftPackageReference "trevosdk-ios" */,
 				F387460D442503817E85D9A5 /* XCRemoteSwiftPackageReference "llama.swift" */,
 			);
 			preferredProjectObjectVersion = 77;
@@ -494,6 +498,14 @@
 				minimumVersion = 2.9999.0;
 			};
 		};
+		F70F972B9BE5F07D3579BB39 /* XCRemoteSwiftPackageReference "trevosdk-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/trevosdk/trevosdk-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.2.0;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -501,6 +513,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = F387460D442503817E85D9A5 /* XCRemoteSwiftPackageReference "llama.swift" */;
 			productName = LlamaSwift;
+		};
+		BFA0B7594AB5D8CDCCAAC81A /* TrevoSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F70F972B9BE5F07D3579BB39 /* XCRemoteSwiftPackageReference "trevosdk-ios" */;
+			productName = TrevoSDK;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
