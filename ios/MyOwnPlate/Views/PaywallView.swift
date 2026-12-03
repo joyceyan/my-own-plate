@@ -100,8 +100,6 @@ struct PaywallView: View {
                        title: "Full history and trends", detail: "See how you're tracking against your plan")
             featureRow(icon: "slider.horizontal.3", color: Theme.carbs,
                        title: "Custom macro targets", detail: "Fine-tune your plan as your goals change")
-            featureRow(icon: "lock.shield.fill", color: Theme.fat,
-                       title: "100% on-device", detail: "Your photos never leave your iPhone")
         }
         .frame(maxWidth: .infinity, alignment: .leading)
     }
