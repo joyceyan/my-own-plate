@@ -7,7 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		39B434927E3D34EF4E1100E3 /* TrevoSDK in Frameworks */ = {isa = PBXBuildFile; productRef = BFA0B7594AB5D8CDCCAAC81A /* TrevoSDK */; };
 		070887D901C9EC5D0D33A465 /* ModelService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0323B436489E8DD5069C13E1 /* ModelService.swift */; };
 		07738ABD8E0ACF09D30EFF4D /* LlamaSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 397E4D8EA9E864FE1570D9B5 /* LlamaSwift */; };
 		09616FAFE244181EB745A457 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1D115CC9F18445754670BCB /* SettingsView.swift */; };
@@ -42,6 +41,7 @@
 		C12C398EDFC29670DDF0E569 /* AnalysisFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD5C8A5C360DF944E6DDC484 /* AnalysisFlowView.swift */; };
 		C61275BE63413B532D2181FC /* Meal.swift in Sources */ = {isa = PBXBuildFile; fileRef = B58BE97EBAA4820B558CB959 /* Meal.swift */; };
 		E94526CAEBEF00BF7F673754 /* NewEntrySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D02C4378F828BB10DC1BB352 /* NewEntrySheet.swift */; };
+		FC1ACF9E6C9E5E060FFC8870 /* TrevoSDK in Frameworks */ = {isa = PBXBuildFile; productRef = A847B12620974B8D6A7D1FA6 /* TrevoSDK */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -87,8 +87,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				39B434927E3D34EF4E1100E3 /* TrevoSDK in Frameworks */,
 				07738ABD8E0ACF09D30EFF4D /* LlamaSwift in Frameworks */,
+				FC1ACF9E6C9E5E060FFC8870 /* TrevoSDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -217,8 +217,8 @@
 			);
 			name = MyOwnPlate;
 			packageProductDependencies = (
-				BFA0B7594AB5D8CDCCAAC81A /* TrevoSDK */,
 				397E4D8EA9E864FE1570D9B5 /* LlamaSwift */,
+				A847B12620974B8D6A7D1FA6 /* TrevoSDK */,
 			);
 			productName = MyOwnPlate;
 			productReference = 88324CCB51B2372FC6CAC0FE /* MyOwnPlate.app */;
@@ -248,8 +248,8 @@
 			mainGroup = 84038DEA6766DDDCEBDCDD8B;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				F70F972B9BE5F07D3579BB39 /* XCRemoteSwiftPackageReference "trevosdk-ios" */,
 				F387460D442503817E85D9A5 /* XCRemoteSwiftPackageReference "llama.swift" */,
+				9ED9819FCB5559C4BCCFF90B /* XCRemoteSwiftPackageReference "trevosdk-ios" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 201B3F6A1B44212FFAA0FD69 /* Products */;
@@ -498,20 +498,20 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		9ED9819FCB5559C4BCCFF90B /* XCRemoteSwiftPackageReference "trevosdk-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/trevosdk/trevosdk-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.2.0;
+			};
+		};
 		F387460D442503817E85D9A5 /* XCRemoteSwiftPackageReference "llama.swift" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/mattt/llama.swift";
 			requirement = {
 				kind = upToNextMajorVersion;
 				minimumVersion = 2.9999.0;
-			};
-		};
-		F70F972B9BE5F07D3579BB39 /* XCRemoteSwiftPackageReference "trevosdk-ios" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/trevosdk/trevosdk-ios";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 0.2.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
@@ -522,9 +522,9 @@
 			package = F387460D442503817E85D9A5 /* XCRemoteSwiftPackageReference "llama.swift" */;
 			productName = LlamaSwift;
 		};
-		BFA0B7594AB5D8CDCCAAC81A /* TrevoSDK */ = {
+		A847B12620974B8D6A7D1FA6 /* TrevoSDK */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = F70F972B9BE5F07D3579BB39 /* XCRemoteSwiftPackageReference "trevosdk-ios" */;
+			package = 9ED9819FCB5559C4BCCFF90B /* XCRemoteSwiftPackageReference "trevosdk-ios" */;
 			productName = TrevoSDK;
 		};
 /* End XCSwiftPackageProductDependency section */

@@ -1,10 +1,10 @@
-import Combine
 import SwiftUI
+import TrevoSDK
 
 struct SplashView: View {
     @Environment(FoodAnalysisViewModel.self) var viewModel
     @State private var variant: String?
-    @State private var variantSubscription: AnyCancellable?
+    @State private var variantSubscription: TrevoSubscription?
 
     private var isVariant: Bool { variant == "variant" }
 

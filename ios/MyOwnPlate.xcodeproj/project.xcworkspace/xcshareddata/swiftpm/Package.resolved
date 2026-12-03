@@ -1,5 +1,5 @@
 {
-  "originHash" : "2e6f1b0e9206478dbf0dd12a35f74562cb1e0efa60df66f116594f050d84c0dd",
+  "originHash" : "73d7511a8654dcb92ddd06abed6576b8e47d15d38c1dc222b6761b5c6cd17ae1",
   "pins" : [
     {
       "identity" : "llama.swift",
@@ -8,6 +8,15 @@
       "state" : {
         "revision" : "3e9974e0f5cf7e124266da46c8c234587301a388",
         "version" : "2.10344.0"
+      }
+    },
+    {
+      "identity" : "trevosdk-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/trevosdk/trevosdk-ios",
+      "state" : {
+        "revision" : "1da8810e858107fe56edbe0e558a00534f00666f",
+        "version" : "0.2.0"
       }
     }
   ],
