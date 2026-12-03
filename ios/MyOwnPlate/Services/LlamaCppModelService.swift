@@ -28,7 +28,6 @@ final class LlamaCppModelService: ModelService, @unchecked Sendable {
         llama_backend_free()
     }
 
-    @MainActor
     func loadModel() async throws {
         guard model == nil else { return }
 

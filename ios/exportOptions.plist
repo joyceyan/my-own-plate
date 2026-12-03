@@ -8,13 +8,8 @@
     <string>upload</string>
     <key>uploadSymbols</key>
     <true/>
-    <key>provisioningProfiles</key>
-    <dict>
-        <key>com.myownplate.app</key>
-        <string>MyOwnPlate App Store Distribution</string>
-    </dict>
     <key>signingStyle</key>
-    <string>manual</string>
+    <string>automatic</string>
     <key>stripSwiftSymbols</key>
     <true/>
     <key>teamID</key>

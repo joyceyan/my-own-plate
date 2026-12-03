@@ -55,7 +55,12 @@ final class FoodAnalysisViewModel {
         #else
         modelError = nil
         do {
-            try await modelService.loadModel()
+            // Model loading reads large GGUF files and initializes llama.cpp state;
+            // keep it off the main actor so the onboarding UI stays responsive.
+            let service = modelService
+            try await Task.detached(priority: .userInitiated) { [service] in
+                try await service.loadModel()
+            }.value
             modelReady = true
         } catch {
             modelError = error.localizedDescription
